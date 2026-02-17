@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | ECO-BIZ.SYS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+</head>
+
+<body>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="logo" style="margin-bottom: 1.5rem;">ECO-BIZ.SYS</div>
+                <h2>Welcome Back</h2>
+                <p>Enter your credentials to access the economy portal</p>
+            </div>
+
+            <form>
+                <div class="form-group">
+                    <label for="email">Business Email</label>
+                    <input type="email" id="email" class="form-input" placeholder="admin@eco-biz.sys" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" class="form-input" placeholder="••••••••" required>
+                </div>
+
+                <div
+                    style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; font-size: 0.8rem;">
+                    <label
+                        style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--text-muted); width: auto; margin-top: 0;">
+                        <input type="checkbox" style="margin-top: 0;"> Remember me
+                    </label>
+                    <a href="#" style="color: var(--primary); text-decoration: none;">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="auth-button">Sign In to Dashboard</button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="#">Create a Business Account</a></p>
+                <br>
+                <a href="home.html" style="color: var(--text-muted);"><i class="uil uil-arrow-left"></i> Back to
+                    Homepage</a>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>

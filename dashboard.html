@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | ECO-BIZ.SYS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+</head>
+
+<body class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="logo">ECO-BIZ.SYS</div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#" class="active"><i class="uil uil-apps"></i> <span>Overview</span></a></li>
+                <li><a href="#"><i class="uil uil-users-alt"></i> <span>Staff Tracking</span></a></li>
+                <li><a href="#"><i class="uil uil-chart-line"></i> <span>Finance</span></a></li>
+                <li><a href="#"><i class="uil uil-box"></i> <span>Goods Management</span></a></li>
+                <li><a href="#"><i class="uil uil-setting"></i> <span>Settings</span></a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="home.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">
+                <i class="uil uil-sign-out-alt"></i> <span>Logout</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="dash-header"
+            style="position: static; background: transparent; padding: 0; backdrop-filter: none; border: none;">
+            <div>
+                <h2 style="font-size: 1.8rem;">Performance Dashboard</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Welcome back, Business Administrator</p>
+            </div>
+            <div class="user-profile">
+                <div class="user-info" style="text-align: right;">
+                    <div style="font-weight: 600;">Alex Johnson</div>
+                    <div style="font-size: 0.75rem; color: var(--text-muted);">Executive Manager</div>
+                </div>
+                <div class="avatar">AJ</div>
+            </div>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="label">Total Staff Members</div>
+                <div class="value">124</div>
+                <div style="color: var(--secondary); font-size: 0.8rem;"><i class="uil uil-arrow-up"></i> +12% this
+                    month</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Active Economy Sources</div>
+                <div class="value">42</div>
+                <div style="color: var(--secondary); font-size: 0.8rem;"><i class="uil uil-check-circle"></i> Highly
+                    Stable</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Trade Operations</div>
+                <div class="value">15</div>
+                <div style="color: var(--accent); font-size: 0.8rem;"><i class="uil uil-clock"></i> 3 Pending Customs
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Marketing ROI</div>
+                <div class="value">3.2x</div>
+                <div style="color: var(--secondary); font-size: 0.8rem;"><i class="uil uil-chart-growth"></i> Above
+                    Target</div>
+            </div>
+        </section>
+
+        <section class="tracking-section">
+            <div class="tracking-header">
+                <h3>Live Staff Tracking</h3>
+                <div style="display: flex; gap: 10px;">
+                    <button class="cta-button" style="padding: 0.5rem 1rem; font-size: 0.8rem;">+ Add Staff</button>
+                    <button class="cta-button"
+                        style="padding: 0.5rem 1rem; font-size: 0.8rem; background: var(--glass); border: 1px solid var(--glass-border);">Export
+                        Report</button>
+                </div>
+            </div>
+
+            <div class="staff-table-container">
+                <table class="staff-table">
+                    <thead>
+                        <tr>
+                            <th>Staff Name</th>
+                            <th>Role & Department</th>
+                            <th>Status</th>
+                            <th>Activity Level</th>
+                            <th>Last Active</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <div class="avatar"
+                                        style="width: 32px; height: 32px; font-size: 0.8rem; background: #3b82f6;">SM
+                                    </div>
+                                    Sarah Miller
+                                </div>
+                            </td>
+                            <td>Financial Analyst / Finance</td>
+                            <td><span class="status-pill status-online">Online</span></td>
+                            <td>High (98%)</td>
+                            <td>Now</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <div class="avatar"
+                                        style="width: 32px; height: 32px; font-size: 0.8rem; background: #8b5cf6;">DK
+                                    </div>
+                                    David Kwesi
+                                </div>
+                            </td>
+                            <td>Logistics Manager / Trade</td>
+                            <td><span class="status-pill status-online">Online</span></td>
+                            <td>Moderate (75%)</td>
+                            <td>2 mins ago</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <div class="avatar"
+                                        style="width: 32px; height: 32px; font-size: 0.8rem; background: #f59e0b;">EL
+                                    </div>
+                                    Elena Rodriguez
+                                </div>
+                            </td>
+                            <td>Marketing Director / Marketing</td>
+                            <td><span class="status-pill status-offline">Offline</span></td>
+                            <td>Daily Avg (82%)</td>
+                            <td>1 hour ago</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <div class="avatar"
+                                        style="width: 32px; height: 32px; font-size: 0.8rem; background: #ec4899;">JT
+                                    </div>
+                                    James Taylor
+                                </div>
+                            </td>
+                            <td>Goods Supervisor / Warehouse</td>
+                            <td><span class="status-pill status-online">Online</span></td>
+                            <td>Optimal (92%)</td>
+                            <td>Now</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
